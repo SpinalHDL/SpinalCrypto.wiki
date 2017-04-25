@@ -10,7 +10,7 @@ MD5 for Message Digest is a hash function producing a 128-bit hash value. MD5 us
 
 # Measure
 
-| Target| Performance | Size | RAM  |
+| Target| Performance | Aera | RAM  |
 |:----: |:---:        |------|------|
 | -     | -           |  -   |   -  |
 
