@@ -2,6 +2,8 @@
 
 The Data Encryption Standard (DES) is a symmetric-key algorithm. DES encrypts/decrypts blocks of 64-bit and uses a 56-bit key for each block of data. 
 
+[[images/DES_Algo.png]]
+
 # Core available
 * DESCore_Std
 
