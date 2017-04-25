@@ -13,9 +13,9 @@ The Triple Data Encryption Standard (3DES or Triple DES) is a symmetric-key algo
 
 # Measure
 
-| Target| Performance | Size | RAM  |
-|:----: |:---:        |------|------|
-| -     | -           |  -   |   -  |
+|  Core       | Target                | Performance | Size | RAM  |
+|    :---:    | :----:                |    :---:    |------|------|
+| *_Std       | Altera Cyclone V (C6) | -           |  -   |   -  |
 
 
 # Example
