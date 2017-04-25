@@ -1,3 +1,23 @@
+# Overview
+
+The Data Encryption Standard (DES) is a symmetric-key algorithm. DES encrypts/decrypts blocks of 64-bit and uses a 56-bit key for each block of data. 
+
+# Core available
+* DESCore_Std
+
+# Spinal Interface
+
+# Measure
+
 | Target| Performance | Size | RAM  |
 |:----: |:---:        |------|------|
 | -     | -           |  -   |   -  |
+
+
+# Example
+
+```scala
+import spinalcrypto.symmetric.des._
+
+val core = new DESCore_Std()
+```
