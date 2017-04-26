@@ -15,7 +15,7 @@ The Data Encryption Standard (DES) is a symmetric-key algorithm. DES encrypts/de
 
 |  Core       | Target                | Performance | Aera | RAM  |
 |    :---:    | :----:                |    :---:    |------|------|
-| DESCore_Std | Altera Cyclone V (C6) | -           |  -   |   -  |
+| *_Std       | Altera Cyclone V (C6) | -           |  -   |   -  |
 
 
 # Example
