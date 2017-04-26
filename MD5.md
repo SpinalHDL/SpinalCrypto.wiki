@@ -1,6 +1,6 @@
 # Overview
 
-MD5 for Message Digest is a hash function producing a 128-bit hash value. MD5 uses block of 512-bit. 
+MD5 for Message Digest is a hash function which takes as input a message of arbitrary length and produce as output a 128-bit hash value. 
 
 <p align="center">
     <img src="/SpinalHDL/SpinalCrypto/wiki/images/MD5_Algo.png" alt="MD5_Algo"/>
