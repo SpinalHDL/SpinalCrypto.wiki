@@ -5,4 +5,5 @@
 * [3DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/3DES)
 
 ### Hash
+* [HMAC](https://github.com/SpinalHDL/SpinalCrypto/wiki/HMAC)
 * [MD5](https://github.com/SpinalHDL/SpinalCrypto/wiki/MD5)
