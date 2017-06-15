@@ -2,7 +2,9 @@
 
 Key-Hash message authentication code (HMAC) is a type of MAC (Message Authentication Code) which is used to verify the integrity and the authenticity of a message. HMAC is computed by using a secret key and a hash function (MD5, SHA-1, SHA-2, ...). 
 
-
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/HMAC_Algo.png" alt="3DES_Algo"/>
+</p>
 
 # Core available
 * HMACCore_Std
