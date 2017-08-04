@@ -47,29 +47,13 @@ libraryDependencies ++= Seq(
 
 ```scala
 import spinal.core._
-import spinal.lib._
-import spinalcrypto.symmetric.SymmetricCryptoBlockIO
 import spinalcrypto.symmetric.des.DESCore_Std
 
 
 object PlayWithSpinalCrypto{
 
-  class DESCoreComponent extends Component {
-
-    val des = new DESCore_Std()
-
-    val io  = slave(new SymmetricCryptoBlockIO(des.gIO))
-
-    des.io <> io
-  }
-
   def main(args: Array[String]): Unit = {
-    SpinalConfig(
-      mode = Verilog,
-      dumpWave = DumpWaveConfig(depth = 0),
-      defaultConfigForClockDomains = ClockDomainConfig(clockEdge = RISING, resetKind = ASYNC, resetActiveLevel = LOW),
-      defaultClockDomainFrequency = FixedFrequency(50 MHz)
-    ).generate(new DESCoreComponent).printPruned
+    SpinalVerilog(new DESCore_Std)
   }
 }
 ```
