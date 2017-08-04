@@ -1,5 +1,5 @@
 ### [Home](https://github.com/SpinalHDL/SpinalCrypto/wiki) 
-### [Getting](https://github.com/SpinalHDL/SpinalCrypto/Getting started)
+### [Getting started](https://github.com/SpinalHDL/SpinalCrypto/Getting)
 
 ### Symmetric
 * [DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/DES)
