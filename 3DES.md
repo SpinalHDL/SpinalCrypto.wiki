@@ -21,7 +21,7 @@ The Triple Data Encryption Standard (3DES or Triple DES) is a symmetric-key algo
 # Example
 
 ```scala
-import spinalcrypto.symmetric.des._
+import spinal.crypto.symmetric.des._
 
 val core = new TripleDESCore_Std()
 ```
