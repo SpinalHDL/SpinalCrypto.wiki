@@ -46,7 +46,7 @@ libraryDependencies ++= Seq(
 
 ```scala
 import spinal.core._
-import spinalcrypto.symmetric.des.DESCore_Std
+import spinal.crypto.symmetric.des.DESCore_Std
 
 
 object PlayWithSpinalCrypto{
