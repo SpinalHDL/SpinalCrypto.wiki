@@ -21,7 +21,7 @@ The Data Encryption Standard (DES) is a symmetric-key algorithm. DES encrypts/de
 # Example
 
 ```scala
-import spinalcrypto.symmetric.des._
+import spinal.crypto.symmetric.des._
 
 val core = new DESCore_Std()
 ```
