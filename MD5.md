@@ -22,7 +22,7 @@ MD5 for Message Digest is a hash function which takes as input a message of arbi
 # Example
 
 ```scala
-import spinalcrypto.hash.md5._
+import spinal.crypto.hash.md5._
 
 val core = new MD5Core_Std()
 ```
