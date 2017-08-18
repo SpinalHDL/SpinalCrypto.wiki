@@ -10,3 +10,7 @@
 
 ### MAC
 * [HMAC](https://github.com/SpinalHDL/SpinalCrypto/wiki/HMAC)
+
+### Misc
+* [Polynomial](https://github.com/SpinalHDL/SpinalCrypto/wiki/Polynomial)
+
