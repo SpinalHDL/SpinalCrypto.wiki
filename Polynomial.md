@@ -1,5 +1,3 @@
-# Polynomial
-
 ## Definition
 
 Polynomial is used for having a code more readable. It is used for instance by LFSR, CRC, Galois field, ...
