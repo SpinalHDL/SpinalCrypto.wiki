@@ -19,14 +19,14 @@ val polynomial = p"x^4 + x^2 + x + 1"
 ### Hexadecimal format
 For writting hexadecimal polynomial you have to give the order of the polynomial and then the hexadecimal value
 ```scala
-// Polynomial used by CRC-32
-val polynomial = p"32'x04C11DB7"  // x^32+x^26+x^23+x^22+x^16+x^12+x^11+x^10+x^8+x^7+x^5+x^4+x^2+x+1 
+// Polynomial used by CRC-32 (x^32+x^26+x^23+x^22+x^16+x^12+x^11+x^10+x^8+x^7+x^5+x^4+x^2+x+1 )
+val polynomial = p"32'x04C11DB7"  
 ```
 
 ### Binary format
 
 ```scala
-val polynomial = p"b10011" // x^4 + x^2 + x + 1 
+val polynomial = p"b10011" // x^4 + x + 1 
 ```
 
 ## Example
