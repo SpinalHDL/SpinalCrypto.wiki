@@ -1,11 +1,11 @@
 # Overview
 
-The Advanced Encryption Standard (AES) is a symmetric-key algorithm. AES encrypts/decrypts blocks of 128-bit and can use a key of 128/192/256-bits.
+The Advanced Encryption Standard (AES) is a symmetric-key algorithm. AES encrypts/decrypts blocks of 128-bit and can use a key of 128/192/256-bit.
 
 
 
 # Core available
-* AESCore_Std (keys : 128/192/256 bits)
+* AESCore_Std (keys : 128/192/256-bit)
 
 # Spinal Interface
 
@@ -19,7 +19,7 @@ The Advanced Encryption Standard (AES) is a symmetric-key algorithm. AES encrypt
 # Example
 
 ```scala
-import spinal.crypto.symmetric.des._
+import spinal.crypto.symmetric.aes._
 
 val core = new AESCore_Std(128 bits)
 ```
