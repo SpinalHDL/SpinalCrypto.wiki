@@ -2,6 +2,9 @@
 
 The Advanced Encryption Standard (AES) is a symmetric-key algorithm. AES encrypts/decrypts blocks of 128-bit and can use a key of 128/192/256-bit.
 
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/DES_Algo.png" alt="AES_Algo"/>
+</p>
 
 
 # Core available
