@@ -2,6 +2,7 @@
 ### [Getting started](https://github.com/SpinalHDL/SpinalCrypto/wiki/Getting-started)
 
 ### Symmetric
+* [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/SymmetricBlockIO)
 * [AES](https://github.com/SpinalHDL/SpinalCrypto/wiki/AES)
 * [DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/DES)
 * [3DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/3DES)
