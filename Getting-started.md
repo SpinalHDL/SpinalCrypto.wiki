@@ -9,12 +9,6 @@ git pull origin master
 cd SpinalHDL
 sbt publish-local
 
-# Get the last version of VexRiscv
-git clone https://github.com/SpinalHDL/VexRiscv.git
-git pull origin master
-cd VexRiscv
-sbt publish-local 
-
 # Get the last version of SpinalCrypto
 git clone https://github.com/SpinalHDL/SpinalCrypto.git
 git pull origin master
