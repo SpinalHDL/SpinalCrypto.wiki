@@ -6,8 +6,9 @@ All hash algorithms are using the ***HashCoreIO** interface.
     <img src="/SpinalHDL/SpinalCrypto/wiki/images/interfaceHashCoreIO.png" alt="InterfaceHashCoreIO"/>
 </p>
 
+# Interface 
 
-<table style="width:100%">
+<table>
   <tr>
     <th>Interface</th>
     <th>Type</th> 
@@ -21,8 +22,8 @@ All hash algorithms are using the ***HashCoreIO** interface.
     <td>A pulse to initialize the hash</td>
   </tr>
   <tr>
-    <td rowspan="3">cmd</td>
-    <td rowspan="3">Stream[Fragment]</td> 
+    <td rowspan="4">cmd</td>
+    <td rowspan="4">Stream[Fragment]</td> 
     <td>valid/ready</td>
     <td>Stream handshake</td>
   </tr>
@@ -33,6 +34,10 @@ All hash algorithms are using the ***HashCoreIO** interface.
   <tr>    
     <td>size</td>
     <td>The size of the msg signal</td>
+  </tr>
+  <tr>    
+    <td>last</td>
+    <td>Last message sent</td>
   </tr>
   <tr>
     <td rowspan="2">rsp</td>
@@ -45,6 +50,7 @@ All hash algorithms are using the ***HashCoreIO** interface.
     <td>Digest message computed</td>
   </tr>
 </table>
+
 
 
 # Timings
