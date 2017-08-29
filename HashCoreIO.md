@@ -3,7 +3,7 @@
 All hash algorithms are using the ***HashCoreIO*** interface. 
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/interfaceHashCoreIO.png" alt="InterfaceHashCoreIO"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/interface_HashCoreIO.png" alt="Interface HashCoreIO"/>
 </p>
 
 # Interface 
@@ -81,5 +81,5 @@ Below, the timing representation of hash :
 
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/hashCoreIO.png" alt="HashCoreIO"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/timing_hashCoreIO.png" alt="HashCoreIO"/>
 </p>

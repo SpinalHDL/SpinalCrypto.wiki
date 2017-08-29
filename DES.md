@@ -3,7 +3,7 @@
 The Data Encryption Standard (DES) is a symmetric-key algorithm. DES encrypts/decrypts blocks of 64-bit and uses a 64-bit key for each block of data. 
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/DES_Algo.png" alt="DES_Algo"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/algo_DES.png" alt="DES"/>
 </p>
 
 # Core available

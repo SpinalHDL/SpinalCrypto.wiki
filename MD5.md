@@ -3,7 +3,7 @@
 MD5 for Message Digest is a hash function which takes as input a message of arbitrary length and produce as output a 128-bit hash value. 
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/MD5_Algo.png" alt="MD5_Algo"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/algo_MD5.png" alt="MD5"/>
 </p>
 
 
