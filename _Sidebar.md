@@ -9,6 +9,7 @@
 
 
 ### Hash
+* [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/HashCoreIO)
 * [MD5](https://github.com/SpinalHDL/SpinalCrypto/wiki/MD5)
 
 ### MAC
