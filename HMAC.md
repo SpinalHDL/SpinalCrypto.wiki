@@ -14,6 +14,10 @@ Key-Hash message authentication code (HMAC) is a type of MAC (Message Authentica
 ## Overview
 The HMAC core is useding the ***HMACCoreStdIO*** interface.
 
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/interface_HMACCoreIO.png" alt="interface HMAC CoreIO"/>
+</p>
+
 ## Interface
 
 <table>
@@ -90,7 +94,7 @@ The HMAC core is useding the ***HMACCoreStdIO*** interface.
 
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/timing_HmacCoreIO.png" alt="interface HMAC CoreIO"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/timing_HmacCoreIO.png" alt="timing HMAC CoreIO"/>
 </p>
 
 # Measure
