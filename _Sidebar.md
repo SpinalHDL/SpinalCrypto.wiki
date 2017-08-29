@@ -13,6 +13,7 @@
 * [MD5](https://github.com/SpinalHDL/SpinalCrypto/wiki/MD5)
 
 ### MAC
+* [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/MAC-Interface)
 * [HMAC](https://github.com/SpinalHDL/SpinalCrypto/wiki/HMAC)
 
 ### Misc
