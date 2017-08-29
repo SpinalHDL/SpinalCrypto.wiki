@@ -7,9 +7,8 @@ The Data Encryption Standard (DES) is a symmetric-key algorithm. DES encrypts/de
 </p>
 
 # Core available
-* DESCore_Std
+* ***DESCore_Std*** works in encryption and decryption. It uses the SymmetricCryptoBlockIO interface. 
 
-# Spinal Interface
 
 # Measure
 
