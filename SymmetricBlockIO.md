@@ -4,7 +4,7 @@ All symmetric algorithms are using the ***SymmetricCryptoBlockIO*** interface.
 
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/interfaceSymmetricBlockIO.png" alt="InterfaceSymmetricBlockIO"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/interface_SymmetricBlockIO.png" alt="Interface SymmetricBlockIO"/>
 </p>
 
 # Interface 
@@ -73,5 +73,5 @@ The timing representation of an encrypt operation looks like as below :
 --->
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/symmetricBlockIO.png" alt="SymmetricBlockIO"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/timing_symmetricBlockIO.png" alt="Timing SymmetricBlockIO"/>
 </p>
