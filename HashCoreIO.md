@@ -1,6 +1,6 @@
 # Overview
 
-All hash algorithms are using the ***HashCoreIO** interface. 
+All hash algorithms are using the ***HashCoreIO*** interface. 
 
 <p align="center">
     <img src="/SpinalHDL/SpinalCrypto/wiki/images/interfaceHashCoreIO.png" alt="InterfaceHashCoreIO"/>
