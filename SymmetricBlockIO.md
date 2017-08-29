@@ -11,41 +11,47 @@ All symmetric algorithms are using the ***SymmetricCryptoBlockIO*** interface.
 
 <table>
   <tr>
-    <th>Interface</th>
-    <th>Type</th> 
-    <th>Name</th>
+    <th colspan="2">Interface</th> 
+    <th colspan="2">Signal</th>
     <th>Description</th>
   </tr>
   <tr>
     <td rowspan="4">cmd</td>
     <td rowspan="4">Stream</td> 
     <td>valid/ready</td>
+    <td>Bool</td>
     <td>Stream handshake</td>
   </tr>
   <tr>
     <td>key</td>
+    <td>Bits</td>
     <td>The key used for the encryption/decryption</td>
   </tr>
   <tr>    
     <td>block</td>
+    <td>Bits</td>
     <td>The block message to encrypt/decrypt</td>
   </tr>
   <tr>    
-    <td>enc</td>
+    <td>enc*</td>
+    <td>Bool</td>
     <td>Mode encrypt (1) or decrypt (0)</td>
   </tr>
   <tr>
     <td rowspan="2">rsp</td>
     <td rowspan="2">Flow</td> 
     <td>valid</td>
+    <td>Bool</td>
     <td>Data valid</td>
   </tr> 
   <tr>   
     <td>block</td>
+    <td>Bits</td>
     <td>The block encrypted/decrypted</td>
   </tr>
 </table>
 
+*this signal is optional 
 
 # Timings
 
