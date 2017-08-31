@@ -10,43 +10,49 @@ All hash algorithms are using the ***HashCoreIO*** interface.
 
 <table>
   <tr>
-    <th>Interface</th>
-    <th>Type</th> 
-    <th>Name</th>
+    <th colspan="2">Interface</th>
+    <th colspan="2">Signal</th>
     <th>Description</th>
   </tr>
   <tr>
     <td>init</td>
     <td>Bool</td> 
     <td>init</td>
+    <td>Bool</td> 
     <td>A pulse to initialize the hash</td>
   </tr>
   <tr>
     <td rowspan="4">cmd</td>
     <td rowspan="4">Stream[Fragment]</td> 
     <td>valid/ready</td>
+    <td>Bool</td> 
     <td>Stream handshake</td>
   </tr>
   <tr>
     <td>msg</td>
+    <td>Bits</td> 
     <td>A part of the message to hash</td>
   </tr>
   <tr>    
     <td>size</td>
+    <td>UInt</td> 
     <td>The size of the msg signal</td>
   </tr>
   <tr>    
     <td>last</td>
+    <td>Bool</td> 
     <td>Last message sent</td>
   </tr>
   <tr>
     <td rowspan="2">rsp</td>
     <td rowspan="2">Flow</td> 
     <td>valid</td>
+    <td>Bool</td> 
     <td>Data valid</td>
   </tr> 
   <tr>   
     <td>digest</td>
+    <td>Bits</td> 
     <td>Digest message computed</td>
   </tr>
 </table>
