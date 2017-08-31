@@ -9,47 +9,54 @@ The HMAC core is using the ***HMACCoreStdIO*** interface.
 
 <table>
   <tr>
-    <th>Interface</th>
-    <th>Type</th> 
-    <th>Name</th>
+    <th colspan="2">Interface</th>
+    <th colspan="2">Signal</th>
     <th>Description</th>
   </tr>
   <tr>
     <td>init</td>
     <td>Bool</td> 
     <td>init</td>
+    <td>Bool</td>  
     <td>A pulse to initialize the HMAC</td>
   </tr>
   <tr>
     <td rowspan="5">cmd</td>
     <td rowspan="5">Stream[Fragment]</td> 
     <td>valid/ready</td>
+    <td>Bool</td> 
     <td>Stream handshake</td>
   </tr>
     <tr>
     <td>key</td>
-    <td>Key</td>
+    <td>Bits</td>
+    <td>Key</td>     
   </tr>
   <tr>
     <td>msg</td>
-    <td>A part of the message to hash</td>
+    <td>Bits</td>
+    <td>A part of the message to hash</td>    
   </tr>
   <tr>    
     <td>size</td>
-    <td>The size of the msg signal</td>
+    <td>UInt</td>
+    <td>The size of the msg signal</td>   
   </tr>
   <tr>    
     <td>last</td>
-    <td>Last message sent</td>
+    <td>Bool</td>
+    <td>Last message sent</td>    
   </tr>
   <tr>
     <td rowspan="2">rsp</td>
     <td rowspan="2">Flow</td> 
     <td>valid</td>
+    <td>Bool</td>
     <td>Data valid</td>
   </tr> 
   <tr>   
     <td>hmac</td>
+    <td>Bits</td>
     <td>hmac computed</td>
   </tr>
 </table>
