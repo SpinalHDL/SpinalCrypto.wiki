@@ -18,4 +18,4 @@
 
 ### Misc
 * [Polynomial](https://github.com/SpinalHDL/SpinalCrypto/wiki/Polynomial)
-
+* [LFSR](https://github.com/SpinalHDL/SpinalCrypto/wiki/LFSR)
