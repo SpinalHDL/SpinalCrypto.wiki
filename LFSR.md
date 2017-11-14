@@ -27,7 +27,7 @@ reg1 := LFSR.Fibonacci(reg1, p"x^8 + x^6 + x^5 + x^4 + 1", LFSR.XNOR, extendsPer
 # Galois
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/lfsr_falois.jpg" alt="LFSR Galois"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/lfsr_galois.jpg" alt="LFSR Galois"/>
 </p>
 
 ## Examples 
