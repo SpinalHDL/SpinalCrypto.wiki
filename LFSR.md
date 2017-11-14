@@ -4,6 +4,10 @@ There are two type of Linear-feedback-shift-register (LFSR) :
 
 # Fibonacci
 
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/lfsr_fibonacci.jpg" alt="LFSR Fibonacci"/>
+</p>
+
 ## Examples 
 
 ```scala
@@ -21,6 +25,10 @@ reg1 := LFSR.Fibonacci(reg1, p"x^8 + x^6 + x^5 + x^4 + 1", LFSR.XNOR, extendsPer
 ```
 
 # Galois
+
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/lfsr_falois.jpg" alt="LFSR Galois"/>
+</p>
 
 ## Examples 
 
