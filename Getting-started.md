@@ -3,12 +3,6 @@
 Execute the following commands to get your sbt repository up to date. 
 
 ```sh
-# Get the last version of the SpinalHDL
-git clone https://github.com/SpinalHDL/SpinalHDL.git
-git pull origin master
-cd SpinalHDL
-sbt publish-local
-
 # Get the last version of SpinalCrypto
 git clone https://github.com/SpinalHDL/SpinalCrypto.git
 git pull origin master
