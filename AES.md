@@ -8,7 +8,7 @@ The Advanced Encryption Standard (AES) is a symmetric-key algorithm. AES encrypt
 
 
 # Core available
-* AESCore_Std (keys : 128/192/256-bit)
+* ***AESCore_Std*** works in encryption/decryption with keys-length of 128/192/256-bit and uses the [SymmetricCryptoBlockIO](https://github.com/SpinalHDL/SpinalCrypto/wiki/SymmetricBlockIO) interface. 
 
 # Spinal Interface
 
