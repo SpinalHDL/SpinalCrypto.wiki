@@ -1,6 +1,6 @@
 # Overview
 
-Block cipher mode of operation ca be used with any symmetric algorithms implemented with the ***SymmetricCryptoBlockIO*** interface. 
+Block cipher mode of operation ca be used with any symmetric algorithms implemented with the [SymmetricCryptoBlockIO](https://github.com/SpinalHDL/SpinalCrypto/wiki/SymmetricBlockIO) interface. 
 
 # Interface BCMO_Std
 
@@ -112,4 +112,3 @@ val chaining = CFB_Std(core.io.g, chainingMode = ENC_DEC, algoMode = ENCRYPT)
 chaining.io.core <> core.io
 chaining.io.bcmo <> ...
 ```
-
