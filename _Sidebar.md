@@ -3,7 +3,7 @@
 
 ### Symmetric
 * [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/SymmetricBlockIO)
-* [BCMO)(https://github.com/SpinalHDL/SpinalCrypto/wiki/)
+* [BCMO](https://github.com/SpinalHDL/SpinalCrypto/wiki/Block-Cipher-Mode-of-Operation-(BCMO))
 * [AES](https://github.com/SpinalHDL/SpinalCrypto/wiki/AES)
 * [DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/DES)
 * [3DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/3DES)
