@@ -7,7 +7,7 @@ The Triple Data Encryption Standard (3DES or Triple DES) is a symmetric-key algo
 </p>
 
 # Core available
-* TripleDESCore_Std
+* ***TripleDESCore_Std*** works in encryption/decryption and uses the [SymmetricCryptoBlockIO](https://github.com/SpinalHDL/SpinalCrypto/wiki/SymmetricBlockIO) interface. 
 
 # Spinal Interface
 
