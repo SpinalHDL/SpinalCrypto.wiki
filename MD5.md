@@ -8,7 +8,7 @@ MD5 for Message Digest is a hash function which takes as input a message of arbi
 
 
 # Core available
-* *** MD5Core_Std*** uses the [HashCoreIO](https://github.com/SpinalHDL/SpinalCrypto/wiki/HashCoreIO) interface. 
+* ***MD5Core_Std*** uses the [HashCoreIO](https://github.com/SpinalHDL/SpinalCrypto/wiki/HashCoreIO) interface. 
 
 # Spinal Interface
 
