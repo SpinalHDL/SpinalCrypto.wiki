@@ -48,6 +48,26 @@ A cyclic redundancy check (CRC) is used for decteting error in a transmission.
   </tr>
 </table>
 
+## Timing 
+<!-- 
+{signal: [
+  {name: 'clk',       wave: 'p.......'},
+  {},
+  ['CMD',
+    {name: 'valid',  wave: '01010101'},
+    {name: 'data',   wave: 'x..3x3x.', data: ["D0","D1"]},
+    {name: 'mode',   wave: 'x4.3...x', data: ["INIT","UPDATE"]},    
+  ],
+  {},
+   {name: 'crc', wave: 'x.3.3.3.', data: ["CRC","CRC", "CRC"]},    
+]
+}
+-->
+
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/timing_crc_combinational.png" alt="CRC_Timing"/>
+</p>
+
 
 # Measure
 
