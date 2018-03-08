@@ -17,6 +17,9 @@
 * [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/MAC-Interface)
 * [HMAC](https://github.com/SpinalHDL/SpinalCrypto/wiki/HMAC)
 
+### Checkusm
+* [CRC](https://github.com/SpinalHDL/SpinalCrypto/wiki/CRC)
+
 ### Misc
 * [Polynomial](https://github.com/SpinalHDL/SpinalCrypto/wiki/Polynomial)
 * [LFSR](https://github.com/SpinalHDL/SpinalCrypto/wiki/LFSR)
