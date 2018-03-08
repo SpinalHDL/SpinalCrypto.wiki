@@ -1,0 +1,72 @@
+# Overview
+
+A cyclic redundancy check (CRC) is used for decteting error in a transmission.
+
+<p align="center">
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/crc.png" alt="CRC"/>
+</p>
+
+
+# Core available
+* ***CRCCombinational*** currently tested only with crc8, crc16 and crc32
+
+
+# Interface 
+
+<table>
+  <tr>
+    <th colspan="2">Interface</th>
+    <th colspan="2">Signal</th>
+    <th>Description</th>
+  </tr>
+  
+  <tr>
+    <td rowspan="5">cmd</td>
+    <td rowspan="5">Flow</td> 
+    <td>valid</td>
+    <td>Bool</td> 
+    <td>valid</td>
+  </tr>
+    <tr>
+    <td>data</td>
+    <td>Bits</td>
+    <td>Message</td>     
+  </tr>
+  <tr>
+    <td>mode</td>
+    <td>CRCCombinationalCmdMode</td>
+    <td>INIT, UPDATE</td>    
+  </tr>
+
+  <tr>   
+    <td>crc</td>
+    <td>Bits</td>
+    <td>CRC result</td>
+  </tr>
+</table>
+
+
+# Measure
+
+|  Core          | Target                | Performance | Aera | RAM  |
+|    :---:       | :----:                |    :---:    |------|------|
+| Combinational  | Altera Cyclone V (C6) | -           |  -   |   -  |
+
+
+# Example
+
+```scala
+import spinal.crypto.checksum._
+
+val crcConfig = CRCCombinationalConfig(
+	crcConfig = CRC32.Standard,
+	dataWidth = 8 bits
+)
+
+val crc = new CRCCombinational(config)
+crc.io.cmd.valid := ...
+crc.io.cmd.data  := ...
+crc.io.cmd.mode  := CRCCombinationalCmdMode.INIT
+
+val result = crc.io.crc
+```
