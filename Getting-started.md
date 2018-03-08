@@ -1,6 +1,6 @@
 # Installation 
 
-Execute the following commands to get your sbt repository up to date. 
+Execute the following commands in order to get SpinalCrypto into your sbt repository. 
 
 ```sh
 # Get the last version of SpinalCrypto
