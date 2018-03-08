@@ -19,10 +19,10 @@ A cyclic redundancy check (CRC) is used for decteting error in a transmission.
     <th colspan="2">Signal</th>
     <th>Description</th>
   </tr>
-  
+ 
   <tr>
-    <td rowspan="5">cmd</td>
-    <td rowspan="5">Flow</td> 
+    <td rowspan="3">cmd</td>
+    <td rowspan="3">Flow</td> 
     <td>valid</td>
     <td>Bool</td> 
     <td>valid</td>
@@ -38,9 +38,12 @@ A cyclic redundancy check (CRC) is used for decteting error in a transmission.
     <td>INIT, UPDATE</td>    
   </tr>
 
-  <tr>   
+
+  <tr>
     <td>crc</td>
-    <td>Bits</td>
+    <td>Bits</td> 
+    <td>crc</td>
+    <td>Bits</td>  
     <td>CRC result</td>
   </tr>
 </table>
