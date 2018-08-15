@@ -13,6 +13,7 @@
 * [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/HashCoreIO)
 * [MD5](https://github.com/SpinalHDL/SpinalCrypto/wiki/MD5)
 * [SHA2](https://github.com/SpinalHDL/SpinalCrypto/wiki/SHA2)
+* [SHA3](https://github.com/SpinalHDL/SpinalCrypto/wiki/SHA3)
 
 ### MAC
 * [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/MAC-Interface)
