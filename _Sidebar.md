@@ -26,7 +26,7 @@
 * [Polynomial](https://github.com/SpinalHDL/SpinalCrypto/wiki/Polynomial)
 * [LFSR](https://github.com/SpinalHDL/SpinalCrypto/wiki/LFSR)
 
-## Padding
+### Padding
 * [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/PaddingIO)
 * [HashPadding](https://github.com/SpinalHDL/SpinalCrypto/wiki/HashPadding)
 * [Pad_xB_1](https://github.com/SpinalHDL/SpinalCrypto/wiki/Pad_xB_1)
