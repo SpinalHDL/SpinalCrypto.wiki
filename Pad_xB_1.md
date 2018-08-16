@@ -23,7 +23,7 @@ This padding algorithm works in byte and it is used by SHA3 and works as follow 
 ```scala
 import spinal.crypto.padding.{HashPadding_Config, HashPadding_Std}
 
-val config = HashPadding_Config(
+val config = Padding_xB_1_Config(
     dataInWidth  = 32 bits ,
     dataOutWidth = 576 bits,
     pad_xB       = 0x06
