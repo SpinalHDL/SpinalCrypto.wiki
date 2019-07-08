@@ -22,7 +22,7 @@ Twofish is a symmetric-key algorithm. Twofish encrypts/decrypts blocks of 128-bi
 # Example
 
 ```scala
-import spinal.crypto.symmetric.aes._
+import spinal.crypto.symmetric.towfish._
 
 val core = new Twofish_Std(128 bits)
 ```
