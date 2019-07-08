@@ -3,7 +3,7 @@
 Twofish is a symmetric-key algorithm. Twofish encrypts/decrypts blocks of 128-bit and can use a key of 128/192/256-bit.
 
 <p align="center">
-    <img src="/SpinalHDL/SpinalCrypto/wiki/images/algo_Twofish.png" alt="Twofish"/>
+    <img src="/SpinalHDL/SpinalCrypto/wiki/images/algo_twofish.png" alt="Twofish"/>
 </p>
 
 
