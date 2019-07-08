@@ -7,7 +7,7 @@
 * [AES](https://github.com/SpinalHDL/SpinalCrypto/wiki/AES)
 * [DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/DES)
 * [3DES](https://github.com/SpinalHDL/SpinalCrypto/wiki/3DES)
-
+* [Twofish](https://github.com/SpinalHDL/SpinalCrypto/wiki/Twofish)
 
 ### Hash
 * [Interface](https://github.com/SpinalHDL/SpinalCrypto/wiki/HashCoreIO)
