@@ -24,7 +24,7 @@ import spinal.crypto.hash._
 import spinal.crypto.hash.md5._
 
 val md5  = new MD5Core_Std()
-val hmac = new HMACCore_Std(HMACCoreStdGeneric(md5.g.hashBlockWidth, md5.g))
+val hmac = new HMACCore_Std(HMACCoreStdConfig(md5.g.hashBlockWidth, md5.g))
 
 hmac.io.hashCore <> md5.io
 hmac.io.hmacCore <> ... // connect the hmac interface 
