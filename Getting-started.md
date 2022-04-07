@@ -5,7 +5,6 @@ Execute the following commands in order to get SpinalCrypto into your sbt reposi
 ```sh
 # Get the last version of SpinalCrypto
 git clone https://github.com/SpinalHDL/SpinalCrypto.git
-git pull origin master
 cd SpinalCrypto
 sbt publishLocal 
 ```
