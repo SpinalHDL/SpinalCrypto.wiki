@@ -7,7 +7,7 @@ Execute the following commands in order to get SpinalCrypto into your sbt reposi
 git clone https://github.com/SpinalHDL/SpinalCrypto.git
 git pull origin master
 cd SpinalCrypto
-sbt publish-local 
+sbt publishLocal 
 ```
 
 # Project configuration 
@@ -44,3 +44,8 @@ object PlayWithSpinalCrypto{
   }
 }
 ```
+
+## Using the library without publishLocal
+
+You can integrate this repository directly as a SBT module in your project. Here is an similar example but for VexRiscv : 
+https://github.com/SpinalHDL/SpinalTemplateSbtDependencies/blob/b66d4937d40fcc979bea1f9662a3724244393c8d/build.sbt#L19
